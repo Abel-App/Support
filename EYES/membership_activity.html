@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>分享护眼日常，赢 Pro 会员 · 护眼宝</title>
+<style>
+  * { box-sizing: border-box }
+  body {
+    margin: 0; color: #233c34; background: #f5f5f2;
+    font: 15px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 640px; margin: auto;
+    padding: 14px max(14px, env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+  }
+  header, section { border-radius: 22px; overflow: hidden }
+  header {
+    position: relative; isolation: isolate; padding: 22px 6% 44px;
+    background: linear-gradient(110deg,#e4f1e3 5%,#d8ecdc 56%,#f8efcc);
+  }
+  .hills { position: absolute; width: 100%; height: 42%; bottom: 0; left: 0; z-index: -2 }
+  .gift { position: absolute; width: 47%; max-height: 96%; bottom: 0; right: 0; z-index: -1 }
+  .brand { font-size: 12px; color: #3d6a55; letter-spacing: 1px; font-weight: 600 }
+  h1 { font-size: clamp(24px,7.4vw,40px); line-height: 1.26; margin: 14px 0 0; letter-spacing: -.02em; color: #163e31 }
+  h1 em { font-style: normal; color: #247653 }
+  section { background: white; margin-top: 14px; padding: 20px 5.5% }
+  h2 { font-size: 19px; line-height: 1.4; margin: 0 0 14px; display: flex; gap: 9px; align-items: center }
+  h2 svg { width: 21px; height: 21px; fill: none; stroke: #38785b; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+  p { margin: 0; color: #506059 }
+  strong { color: #204e3c }
+  .reward {
+    --ink: #216344; --paper: #eaf6ed;
+    background: var(--paper); padding: 12px 15px; border-radius: 14px;
+  }
+  .reward + .reward { margin-top: 10px }
+  .year { --ink: #345b9b; --paper: #eef4ff }
+  .forever { --ink: #935410; --paper: #fff2d9 }
+  .reward h3 { display: flex; align-items: center; gap: 6px; color: var(--ink); font-size: 17px; line-height: 1.4; margin: 0 0 6px }
+  .reward svg { width: 21px; height: 21px; fill: currentColor }
+  .reward span { margin-left: auto; font-size: 14px; font-weight: 500 }
+  .reward b { font-size: 22px; font-weight: 750; font-variant-numeric: tabular-nums }
+  .reward p { color: #35443e; font-size: 14px; line-height: 1.5 }
+  .platforms { font-size: 14px; margin: -5px 0 14px }
+  .limit { font-size: 13px; color: #596e62; margin-top: 13px }
+  .dates { display: flex; gap: 12px; margin: 0 0 20px; font-size: 13px; color: #596e62 }
+  .dates div { flex: 1 }
+  .dates div + div { flex: .5; padding-left: 12px; border-left: 1px solid #e6ebe6 }
+  .dates b { display: block; font-size: clamp(13px, 4vw, 16px); color: #264937; white-space: nowrap }
+  ol { list-style: none; padding: 0; margin: 0; counter-reset: step }
+  li { position: relative; counter-increment: step; padding-left: 35px }
+  li + li { margin-top: 18px }
+  li::before { content: counter(step); position: absolute; left: 0; top: 1px; background: #e6f2e7; color: #316744; border-radius: 50%; width: 24px; font-weight: 600; text-align: center; font-size: 14px; line-height: 24px }
+  h3 { font-size: 16px; margin: 0 0 4px }
+  .contact { color: #226447; overflow-wrap: anywhere; font-weight: 600; -webkit-user-select: all; user-select: all }
+  details { border-top: 1px solid #edf0eb }
+  section > details:first-of-type { border: 0 }
+  summary { cursor: pointer; font-weight: 600; padding: 12px 24px 12px 0; list-style: none; position: relative }
+  summary::-webkit-details-marker { display: none }
+  summary::after { content: ""; position: absolute; top: 18px; right: 5px; width: 7px; height: 7px; border: solid #698375; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg) }
+  details[open] summary::after { transform: translateY(4px) rotate(225deg) }
+  details p { padding-bottom: 15px }
+  li p + p { margin-top: 6px }
+  .rules { padding-bottom: 10px }
+  .rules h2 { margin-bottom: 4px }
+  .warning { font-size: 14px; padding: 13px 15px; border-radius: 12px; background: #fff5e6; color: #81511d; margin-bottom: 10px }
+  .post-rules strong { color: inherit; font-weight: 700 }
+  @media (max-width: 359px) {
+    section { padding: 18px 14px }
+    .dates { gap: 8px }
+    .dates div + div { padding-left: 8px }
+    .reward { padding: 11px 12px }
+    .reward h3 { font-size: 16px }
+    .reward p, .platforms { font-size: 13px }
+  }
+  @media (min-width: 540px) {
+    header { padding-block: 36px 60px }
+    section { padding-block: 26px }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">护眼宝</div>
+    <h1>分享护眼日常<br/>赢 <em>Pro</em> 会员</h1>
+    <svg class="hills" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#b8d9bd" d="M0 65Q84 39 162 57T322 29T400 17V90H0Z"/>
+      <path fill="#90bd9f" d="M0 50Q60 45 122 68T263 55T400 35V90H0Z"/>
+      <path fill="#689e81" d="M82 90Q142 64 243 63T400 45V90Z"/>
+    </svg>
+    <svg class="gift" viewBox="0 0 180 188" aria-hidden="true">
+      <defs>
+        <linearGradient id="paper" x2=".3" y2="1"><stop stop-color="#fff9e4"/><stop offset="1" stop-color="#ffdfa4"/></linearGradient>
+        <linearGradient id="ribbon" x2=".25" y2="1"><stop stop-color="#ffab60"/><stop offset="1" stop-color="#dc632d"/></linearGradient>
+        <path id="shine" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11"/>
+      </defs>
+      <circle cx="106" cy="85" r="64" fill="#fff9dd" opacity=".75"/>
+      <g fill="#447e5b">
+        <path d="M120 144Q122 98 168 75Q172 134 120 144"/>
+        <path d="M118 143Q150 111 179 119Q163 148 118 143" fill="#215c45"/>
+        <path d="M62 158Q2 149 8 109Q42 113 62 158"/>
+        <path d="M43 150Q12 109 31 84Q56 105 43 150" fill="#78a75d" transform="rotate(-14 31 84)"/>
+      </g>
+      <ellipse cx="94" cy="161" rx="72" ry="10" fill="#376c4b" opacity=".36"/>
+      <g transform="rotate(-8 89 112)">
+        <path fill="#e2a456" d="M45 98L140 96V145Q140 150 135 151L112 160Z"/>
+        <rect x="44" y="95" width="71" height="65" rx="5" fill="url(#paper)"/>
+        <path fill="#de642d" d="M70 102H87V160H70Z"/>
+        <path fill="#a65e28" opacity=".2" d="M44 96H140V113L114 121H44Z"/>
+        <path d="M87 82C26 86 43 26 73 56Q82 64 87 82ZM88 82C91 34 136 33 116 65Q108 77 88 82Z" fill="none" stroke="url(#ribbon)" stroke-width="10"/>
+        <path fill="#efb868" d="M41 87L72 77H143V101L116 112Z"/>
+        <path fill="#fff3cb" d="M40 87L69 77H143L117 87Z"/>
+        <rect x="39" y="86" width="80" height="26" rx="4" fill="url(#paper)"/>
+        <path fill="url(#ribbon)" d="M69 112V86L90 77H108L88 86V112Z"/>
+        <path fill="#ec7834" d="M116 101Q112 84 91 81Q109 69 132 95L123 94Z"/>
+        <rect x="78" y="70" width="20" height="15" rx="6" fill="#fb9143"/>
+      </g>
+      <g fill="#fff"><use href="#shine" x="28" y="57"/><use href="#shine" x="146" y="75"/><use href="#shine" x="164" y="36"/></g>
+      <g fill="#efaa3a"><use href="#shine" x="83" y="25"/><circle cx="41" cy="31" r="3"/><circle cx="143" cy="49" r="3"/></g>
+    </svg>
+  </header>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11v10h16V11M2 7h20v4H2zM12 7v14M12 7C3 7 5 0 9 3q2 1 3 4Zm0 0c9 0 7-7 3-4q-2 1-3 4Z"/></svg>活动奖励</h2>
+    <p class="platforms">任选一个平台 · 小红书、微博、B站、抖音</p>
+    <div class="reward">
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 3a9.5 9.5 0 1 0 11 12M17 2l1.5 4L22 7l-3.5 1.5L17 12l-1.5-3.5L12 7l3.5-1Z"/></svg>月度会员<span><b>0</b> 赞也能领</span></h3>
+      <p>App Store 五星好评 ＋ 社交平台发帖</p>
+    </div>
+    <div class="reward year">
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1Z"/></svg>年度会员<span>单篇至少 <b>30</b> 赞</span></h3>
+      <p>App Store 五星好评 ＋ 社交平台发帖</p>
+    </div>
+    <div class="reward forever">
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6l5 4 5-7 5 7 5-4-2 11H4Zm2 13h16v2H4Z"/></svg>永久会员<span>单篇至少 <b>100</b> 赞</span></h3>
+      <p>App Store 五星好评 ＋ 社交平台发帖</p>
+    </div>
+    <p class="limit">点赞数不跨帖累加。本次活动每人只领一次，按达标的最高档发放，领取后不能升级。</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg>如何参与</h2>
+    <div class="dates">
+      <div>作品发布时间<b>2026.12.18–2027.03.31</b></div>
+      <div>领取截止日<b>2027.06.30</b></div>
+    </div>
+    <ol>
+      <li>
+        <h3>在 App Store 留下五星好评</h3>
+        <p>给护眼宝打 5 星，写下使用感受，截图保留星级和评论内容。</p>
+      </li>
+      <li>
+        <h3>公开发帖，图文和视频二选一</h3>
+        <p>从小红书、微博、B站、抖音中任选一个平台发帖，带上话题 <strong>#护眼宝</strong>。</p>
+        <p>可以发 1 张护眼宝截图，配一句使用感受，也可以发一段使用护眼宝的录屏，时长不限。</p>
+      </li>
+      <li class="post-rules">
+        <h3>写评价和发帖规则</h3>
+        <p>在 App Store 写评价或在社交平台发帖时，请分享自己的使用感受，<strong>请勿在正文里介绍活动名称、奖励规则或领取方式</strong>。</p>
+        <p>发布后<strong>请勿修改或删除</strong>帖子，领奖后也请保持公开。</p>
+        <p><strong>禁止刷帖、买赞或互刷。</strong></p>
+      </li>
+      <li>
+        <h3>发邮件申请会员</h3>
+        <p>将<strong>好评截图和帖子链接</strong>发到 <span class="contact">abel_dev@icloud.com</span>。请遮住截图中的 Apple 账户、手机号等隐私信息。</p>
+      </li>
+      <li>
+        <h3>查收兑换码</h3>
+        <p>我们预计在 7 个工作日内回复。审核通过后，按邮件提示前往 App Store 兑换。</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="rules">
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 4v6q-1 7-9 10Q4 19 3 12V6ZM8 12l3 3 5-6"/></svg>审核与注意事项</h2>
+    <details open>
+      <summary>点赞数如何计算？</summary>
+      <p>以北京时间为准，作品须在活动期内发布。仅计算申请时单篇原帖的点赞数，不跨平台或跨作品累加。完成五星好评和公开发帖后，单篇不足 30 赞可领月度会员，30 至 99 赞可领年度会员，达到 100 赞可领永久会员。发码后不再升级。</p>
+    </details>
+    <details open>
+      <summary>哪些情况会影响审核？</summary>
+      <p>评价或帖子不符合第 2、3 步的要求，申请将无法通过审核。链接失效时，请补发有效链接。刷帖、买赞、互刷、冒用他人作品、多账号重复申领或伪造截图，将取消本次活动资格。</p>
+    </details>
+    <details>
+      <summary>数据异常或审核有误怎么办？</summary>
+      <p>如果无法核实帖子的点赞数，我们会通过邮件说明原因。如对审核结果有异议，可在收到邮件后 7 天内直接回复，申请复核。</p>
+    </details>
+    <p class="warning">请勿向任何人提供密码、验证码或付款信息。兑换码仅限本人使用，不可转售或折现。</p>
+  </section>
+</main>
+</body>
+</html>
